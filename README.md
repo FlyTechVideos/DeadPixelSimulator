@@ -4,7 +4,7 @@ Because who doesn't love a dead pixel on the screen ...
 
 ![Dead pixel simulator showcase](showcase.png)
 
-As seen on YouTube (link to be updated once the video is online).
+As seen on YouTube ([https://youtu.be/a2ojpAbMyko](https://youtu.be/a2ojpAbMyko)).
 
 ## READ THIS BEFORE YOU ACTUALLY RUN THE THING
 
